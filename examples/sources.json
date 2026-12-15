@@ -1,0 +1,8 @@
+[
+  {"company":"Example North","provider":"greenhouse","file":"feeds/greenhouse.json"},
+  {"company":"Example West","provider":"lever","file":"feeds/lever.json"},
+  {"company":"Example East","provider":"ashby","file":"feeds/ashby.json"},
+  {"company":"Example South","provider":"teamtailor","file":"feeds/teamtailor.xml"},
+  {"company":"Example Empty","provider":"greenhouse","file":"feeds/empty.json"},
+  {"company":"Example Unavailable","provider":"lever","file":"feeds/missing.json"}
+]
